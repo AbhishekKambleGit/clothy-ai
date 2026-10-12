@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# Secrets
+.env
+*.env
+
+# Customer or test photos and generated results must never be committed
+uploads/
+storage/
+test_photos/
+
+# Model files (too large, and downloaded separately)
+*.safetensors
+*.bin
+*.pth
+*.onnx

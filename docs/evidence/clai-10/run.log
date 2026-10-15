@@ -1,0 +1,10 @@
+model load: 69.0 s
+warm-up (excluded): total 68.8 s (mask 2.9, diffusion 65.8), peak GPU 5003 MiB, warnings: none
+run 1: total 80.3 s (mask 1.1, diffusion 79.2), peak GPU 5003 MiB, warnings: none
+run 2: total 79.1 s (mask 1.0, diffusion 78.1), peak GPU 5003 MiB, warnings: none
+run 3: total 79.1 s (mask 1.0, diffusion 78.1), peak GPU 5003 MiB, warnings: none
+---- summary ----
+model load: 69.0 s | warm-up: 68.8 s
+timed runs: 80.3, 79.1, 79.1 | mean 79.5 s, min 79.1, max 80.3
+peak GPU memory: 5003 MiB = 4.89 GB (torch max_memory_allocated)
+saved result and log to /content/evidence

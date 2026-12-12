@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+*.log
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+coverage
+Untitled*.ipynb
+.ipynb_checkpoints/

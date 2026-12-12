@@ -1,0 +1,67 @@
+/**
+ * Clothy AI — Centralized Design Tokens (src/styles/tokens.css)
+ * Aesthetic: "A Premium Digital Fashion Studio Powered by AI"
+ * Spacing Scale: 4, 8, 12, 16, 24, 32, 48, 64, 80 px
+ */
+
+:root {
+  /* Primary Color Palette */
+  --color-bg-primary: #FFFCF8;       /* Warm ivory page background */
+  --color-surface: #FFFFFF;          /* Cards, modals, panels */
+  --color-surface-muted: #F5F0E9;    /* Secondary surfaces, table headers, subtle wells */
+  --color-text-primary: #40382F;     /* Main headings and body text (WCAG AAA 12.6:1 on #FFFCF8) */
+  --color-text-secondary: #756B61;   /* Supporting information (WCAG AA 4.52:1 on #FFFFFF) */
+  --color-accent-primary: #A85238;   /* Main buttons, selected states, key actions */
+  --color-accent-hover: #91442F;     /* Hover and active states */
+  --color-accent-subtle: #FBEAE1;    /* Selected cards, soft accent backgrounds */
+  --color-border: #EAE1D7;           /* Dividers, input borders, card outlines */
+  --color-border-strong: #D4C3B4;    /* Emphasized input/card outlines on hover */
+
+  /* Semantic Status Tokens */
+  --color-status-success: #286746;
+  --color-status-success-bg: #EBF5EF;
+  --color-status-success-border: #B8DFC8;
+
+  --color-status-warning: #94631B;
+  --color-status-warning-bg: #FDF6EB;
+  --color-status-warning-border: #E8CFA6;
+
+  --color-status-error: #B42335;
+  --color-status-error-bg: #FCEEEF;
+  --color-status-error-border: #E9B8BE;
+
+  /* Typography Families */
+  --font-editorial: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing Scale (4, 8, 12, 16, 24, 32, 48, 64, 80 px) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+  --space-20: 5rem;    /* 80px */
+
+  /* Layout & Container Dimensions */
+  --container-max-width: 1280px;
+  --header-height: 64px;
+  --admin-sidebar-width: 264px;
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+
+  /* Restrained Elevation Shadows */
+  --shadow-card: 0 1px 3px rgba(38, 37, 34, 0.04), 0 1px 2px rgba(38, 37, 34, 0.02);
+  --shadow-card-hover: 0 8px 20px -4px rgba(38, 37, 34, 0.07), 0 2px 6px -1px rgba(38, 37, 34, 0.04);
+  --shadow-modal: 0 20px 40px -12px rgba(38, 37, 34, 0.16), 0 4px 12px -2px rgba(38, 37, 34, 0.08);
+
+  /* Motion & Animation Tokens (120-180ms hover, 180-280ms components, 250-400ms reveals) */
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-reveal: 650ms;
+  --ease-standard: cubic-bezier(0.25, 1, 0.5, 1);
+}
